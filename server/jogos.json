@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Minecraft",
+    "platform": "PC",
+    "hours": 120
+  },
+  {
+    "id": 2,
+    "name": "GTA V",
+    "platform": "PC",
+    "hours": 85
+  },
+  {
+    "id": 3,
+    "name": "Counter-Strike 2",
+    "platform": "PC",
+    "hours": 240
+  },
+  {
+    "id": 6,
+    "name": "cs",
+    "platform": "PC",
+    "hours": 11
+  }
+]
