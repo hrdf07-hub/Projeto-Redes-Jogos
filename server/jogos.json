@@ -16,11 +16,5 @@
     "name": "Counter-Strike 2",
     "platform": "PC",
     "hours": 240
-  },
-  {
-    "id": 6,
-    "name": "cs",
-    "platform": "PC",
-    "hours": 11
   }
 ]
